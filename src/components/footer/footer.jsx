@@ -6,9 +6,9 @@ function Footer () {
         <footer className='footer'>
             <div className='footer-container'>
                 <ul className='nav'>
-                    <li><a href="">О компании</a></li>
-                    <li><a href="">Товары</a></li>
-                    <li><a href="">Сертификаты</a></li> 
+                    <li><button>О компании</button></li>
+                    <li><button>Товары</button></li>
+                    <li><button>Сертификаты</button></li> 
                 </ul>
             <div className='logo'>
                 <img src={footerlogo} alt="" />
