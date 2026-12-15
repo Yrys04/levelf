@@ -1,8 +1,6 @@
 import './App.css';
 import Footer from './components/footer/footer';
-import Header from './components/header/header';
 import Header2 from './components/header2/header2';
-import Apipage from './pages/api/api';
 import BasketPage from './pages/basket/basket';
 import DetailPage from './pages/detail/detail';
 import HomePage from './pages/home/home';

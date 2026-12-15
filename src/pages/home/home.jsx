@@ -45,7 +45,6 @@ function HomePage() {
             <div className='container-card'>
                 <div className='card-title'>
                     <h2>Товары</h2>
-                    <a href="">Смотреть все</a>
                 </div>
                 <div className='products'>
                     {
