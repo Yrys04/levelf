@@ -15,12 +15,12 @@ function Footer () {
             </div>
             <div className="contacts">
                     <div className="phones">
-                        <a href="tel:8-939-748-21-49">8-939-748-21-49</a>
-                        <a href="tel:8-939-748-21-49">8-917-924-11-89</a>
+                        <button>8-939-748-21-49</button>
+                        <button>8-917-924-11-89</button>
                     </div>
-                    <a href="tel:8-939-748-21-49" className="email">
+                    <button className="email">
                         level.food2023@yandex.ru
-                    </a>
+                    </button>
                     <p className="footer-address">
                         Республика Татарстан, г<br />
                         Казань, ул Родины, зд. 2 к.<br />
