@@ -15,10 +15,10 @@ function Footer () {
             </div>
             <div className="contacts">
                     <div className="phones">
-                        <a href="">8-939-748-21-49</a>
-                        <a href="">8-917-924-11-89</a>
+                        <a href="tel:8-939-748-21-49">8-939-748-21-49</a>
+                        <a href="tel:8-939-748-21-49">8-917-924-11-89</a>
                     </div>
-                    <a href="" className="email">
+                    <a href="tel:8-939-748-21-49" className="email">
                         level.food2023@yandex.ru
                     </a>
                     <p className="footer-address">

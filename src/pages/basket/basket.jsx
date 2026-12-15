@@ -1,4 +1,3 @@
-import Card from '../../components/card/card';
 import './basket.css'
 
 function BasketPage({ basket, deleteCard }) {
