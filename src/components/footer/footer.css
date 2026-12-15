@@ -1,0 +1,70 @@
+.footer {
+    background-color: #000000;
+    color: #ffffff;
+    border-top: 1px solid rgba(255, 255, 255, 0.35); 
+    padding: 48px 60px;
+}
+
+.footer-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;           
+    gap: 32px;
+}
+
+.nav {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.logo img {
+    width: 130px;
+    height: auto;
+    display: block;
+}
+
+.contacts {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end; 
+    text-align: right;
+    gap: 14px;
+    font-size: 15px;
+}
+
+.phones {
+    display: flex;
+    gap: 20px;
+}
+
+.phones a,
+.email {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.address {
+    line-height: 1.4;
+    color: #e5e5e5;
+}
+
+.footer-legal {
+    margin-top: 4px;
+    color: #cccccc;
+    font-size: 14px;
+}
+
+@media(max-width: 500px) {
+    .footer {
+        padding: 20px;
+    }
+}

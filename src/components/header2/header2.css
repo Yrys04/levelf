@@ -1,0 +1,35 @@
+.header2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 0;
+    border-bottom: 1px solid #FFFFFF;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.btn button {
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    background-color: #E31E24;
+    color: white;
+}
+
+.basket {
+    color: white;
+}
+
+@media(max-width: 500px) {
+    .btn button {
+        display: none;
+    }
+
+    .header2 {
+        padding: 20px;
+    }
+}

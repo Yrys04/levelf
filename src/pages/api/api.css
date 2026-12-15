@@ -1,0 +1,24 @@
+.api-page {
+    max-width: 1280px;
+    margin: 20px auto;
+}
+
+.send {
+    display: flex;
+    gap: 10px;
+}
+
+.send input {
+    padding: 10px;
+}
+
+.send button {
+    padding: 10px;
+}
+
+.chat {
+    width: 600px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}

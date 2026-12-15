@@ -1,0 +1,11 @@
+.item-basket img {
+    width: 100px;
+}
+
+.item-basket {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    border-bottom: 1px solid white;
+}
