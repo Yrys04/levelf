@@ -6,6 +6,7 @@ import DetailPage from './pages/detail/detail';
 import HomePage from './pages/home/home';
 import { Routes, Route } from 'react-router-dom'
 import { useState } from 'react';
+import ScrollToTop from './scroll';
 
 
 
@@ -28,6 +29,7 @@ function App() {
 
   return ( 
     <div className="App">
+      <ScrollToTop/>
       <Header2 />
       <Routes>
         <Route path='/' element={ <HomePage />} />
